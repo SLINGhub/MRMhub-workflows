@@ -66,12 +66,12 @@ provides a minimal one. Without it, render HTML only, e.g.
 
 ```r
 if (!require("pak")) install.packages("pak")
-pak::pak("SLINGhub/MRMhub")
+pak::pak("SLINGhub/MRMhub@v0.9.9")
 ```
 
-> **Reproducibility note.** To install a fixed version, install from a specific
-> commit or release tag once a version carrying this API is published, e.g.
-> `pak::pak("SLINGhub/MRMhub@<tag-or-sha>")`.
+> **Reproducibility note.** `@v0.9.9` installs the exact version used to render
+> this site. For new analyses, install the latest release with
+> `pak::pak("SLINGhub/MRMhub")`.
 
 ## Licence
 
